@@ -11,7 +11,8 @@ namespace Tyuiu.EsikovKD.Sprint1.Task0.V25.Test
         [TestMethod]
         public void CheckCalculateValid()
         {
-            int res = DataService.Calculate();
+            DataService ds = new DataService();
+            int res = ds.Calculate();
             Assert.AreEqual(3, res);
         }
     }

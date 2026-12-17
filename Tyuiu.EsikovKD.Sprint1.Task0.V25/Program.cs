@@ -24,7 +24,8 @@ namespace Tyuiu.EsikovKD.Sprint1.Task0.V25
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("(30/6-4)*3 = " + DataService.Calculate());
+            DataService ds = new DataService();
+            Console.WriteLine("(30/6-4)*3 = " + ds.Calculate());
 
             Console.ReadKey();
         }
