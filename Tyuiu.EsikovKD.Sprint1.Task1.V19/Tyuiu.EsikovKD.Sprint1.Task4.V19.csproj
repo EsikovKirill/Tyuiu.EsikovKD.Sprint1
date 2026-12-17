@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\C#\Tyuiu.EsikovKD.Sprint1\Tyuiu.EsikovKD.Sprint1.Task4.V19\Program.cs" Link="Program.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.EsikovKD.Sprint1.Task4.V19.Lib\Tyuiu.EsikovKD.Sprint1.Task4.V19.Lib.csproj" />
+  </ItemGroup>
+
+</Project>
