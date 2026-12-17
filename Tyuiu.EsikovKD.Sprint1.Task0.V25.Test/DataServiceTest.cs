@@ -12,8 +12,8 @@ namespace Tyuiu.EsikovKD.Sprint1.Task0.V25.Test
         public void CheckCalculateValid()
         {
             DataService ds = new DataService();
-            int res = ds.Calculate();
-            Assert.AreEqual(3, res);
+            double res = ds.Calculate();
+            Assert.AreEqual(3.0, res);
         }
     }
 }
